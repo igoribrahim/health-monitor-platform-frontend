@@ -1,0 +1,123 @@
+import assert from "node:assert/strict";
+import { mkdir } from "node:fs/promises";
+import { chromium } from "playwright";
+const screenshotDirectory = process.env.SMOKE_SCREENSHOT_DIR ?? "docs/screenshots/sprint-6";
+const origin = process.env.SMOKE_ORIGIN ?? "http://127.0.0.1:3187";
+const browser = await chromium.launch({headless:true});
+try {
+  const context = await browser.newContext({serviceWorkers:"block",hasTouch:true,locale:"pt-BR"});
+  let external = 0;
+  const errors = [];
+  await context.route("**/*", route => {
+    if (new URL(route.request().url()).origin !== origin) {external++;return route.abort();}
+    return route.continue();
+  });
+  const page = await context.newPage();
+  page.on("pageerror",error => errors.push(error.name));
+  await page.goto(origin+"/peso");
+  const summary = page.getByRole("region",{name:"Avaliações corporais — dados demonstrativos"});
+  assert.match(await summary.innerText(),/96 kg/);
+  assert.match(await summary.innerText(),/90 kg/);
+  assert.match(await summary.innerText(),/−6,0 kg/);
+  assert.match(await summary.innerText(),/−6,25%/);
+  const timeline = page.getByRole("list",{name:"Aplicações de tirzepatida"});
+  assert.equal(await timeline.getByRole("listitem").count(),6);
+  assert(!(await timeline.innerText()).includes("09/10"));
+  await timeline.getByRole("button",{name:"16/09/2026 · 10 mg"}).focus();
+  await page.keyboard.press("Enter");
+  const details = page.getByRole("region",{name:"Detalhes da aplicação"});
+  await details.waitFor();
+  assert.match(await details.innerText(),/Relato fictício de demonstração/);
+  assert.match(await details.innerText(),/Cenário fictício — não é registro clínico/);
+  assert.match(await details.innerText(),/Concentração: não informada/);
+  await details.getByRole("button",{name:"Fechar detalhes"}).click();
+  const weight = page.getByRole("region",{name:"Evolução do peso"});
+  assert.match(await weight.locator("h2").innerText(),/Apple Saúde/);
+  await page.getByLabel("Fonte do peso").selectOption("assessments");
+  assert.match(await weight.locator("h2").innerText(),/Avaliações corporais/);
+  assert.match(await weight.locator(".weight-indicators").innerText(),/96 kg/);
+  assert.equal(await weight.locator(".recharts-line-dot").count(),3);
+  await page.getByRole("checkbox",{name:"Exibir aplicações relatadas de tirzepatida"}).check();
+  assert.equal(await weight.locator(".application-reference-line").count(),6);
+  await weight.getByRole("button",{name:"16/09/2026 · 10 mg"}).focus();
+  await page.getByRole("tooltip").waitFor();
+  assert.match(await page.getByRole("tooltip").innerText(),/Cenário fictício — não é registro clínico/);
+  await page.keyboard.press("Escape");
+  assert.equal(await page.getByRole("tooltip").count(),0);
+  const composition = page.getByRole("region",{name:"Composição corporal"});
+  assert.equal(await composition.locator(".weight-chart").count(),1);
+  for (const [metric,dots,title] of [["fatPercent",3,"Gordura corporal"],["fatKg",3,"Massa de gordura"],["muscleKg",2,"Massa muscular"],["bmi",3,"IMC"]]) {
+    await page.getByLabel("Métrica de composição corporal").selectOption(metric);
+    assert.equal(await composition.locator(".composition-longitudinal h3").innerText(),title);
+    assert.equal(await composition.locator(".recharts-line-dot").count(),dots);
+  }
+  await page.getByLabel("Métrica de composição corporal").selectOption("fatPercent");
+  await page.getByLabel("Fonte do peso").selectOption("apple");
+  assert(!(await page.getByLabel("Data de início (UTC)").isVisible()));
+  await page.getByText("Nenhum sintoma informado neste período.",{exact:true}).waitFor();
+  await mkdir(screenshotDirectory,{recursive:true});
+  const heights = {};
+  for (const width of [1440,768,390]) {
+    await page.setViewportSize({width,height:1000});
+    await page.waitForFunction(() => [...document.querySelectorAll(".weight-chart")].every(chart => {
+      const svg = chart.querySelector("svg[role=application]");
+      return svg && svg.getBoundingClientRect().width <= chart.getBoundingClientRect().width + 1;
+    }));
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    assert(await page.locator(".source-weight-panel svg.recharts-surface").isVisible());
+    assert(await composition.locator(".composition-longitudinal svg.recharts-surface[role=application]").isVisible());
+    if (width === 390) await timeline.getByRole("button",{name:"05/10/2026 · 12,5 mg"}).tap();
+    else await timeline.getByRole("button",{name:"05/10/2026 · 12,5 mg"}).click();
+    await details.waitFor();
+    assert.match(await details.innerText(),/12,5 mg/);
+    await details.getByRole("button",{name:"Fechar detalhes"}).click();
+    if (width === 390) {
+      await page.getByRole("checkbox",{name:"Exibir aplicações relatadas de tirzepatida"}).check();
+      await weight.getByRole("button",{name:"05/10/2026 · 12,5 mg"}).tap();
+      await page.getByRole("tooltip").waitFor();
+      assert.match(await page.getByRole("tooltip").innerText(),/Relato fictício de demonstração/);
+      await page.keyboard.press("Escape");
+      await page.getByRole("checkbox",{name:"Exibir aplicações relatadas de tirzepatida"}).uncheck();
+    }
+    await page.getByRole("heading",{name:"Evolução do peso",level:1,exact:true}).click();
+    await page.evaluate(() => {window.scrollTo(0,0);document.querySelector(".application-scroll").scrollLeft = 0;});
+    heights[width] = await page.evaluate(() => document.documentElement.scrollHeight);
+    await page.screenshot({path:`${screenshotDirectory}/peso-${width}.png`,fullPage:true});
+  }
+  await page.getByText("Detalhamento histórico e proveniência",{exact:true}).click();
+  const history = page.getByRole("region",{name:"Tabela histórica de avaliações"});
+  await history.waitFor();
+  assert.match(await history.innerText(),/Não disponível/);
+  assert.equal(await history.locator("tbody tr").count(),3);
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await page.getByText("Adicionar exemplo de sintoma",{exact:true}).click();
+  await page.getByLabel("Data de início (UTC)").fill("2026-09-17");
+  await page.getByLabel("Data de término (opcional)").fill("2026-09-18");
+  await page.getByLabel("Sintoma",{exact:true}).selectOption("Cefaleia");
+  await page.getByLabel("Observações do sintoma").fill("Synthetic browser example");
+  await page.getByRole("button",{name:"Adicionar sintoma à demonstração"}).click();
+  await page.getByText("Synthetic browser example",{exact:true}).waitFor();
+  assert.match(await page.getByRole("status").innerText(),/somente nesta sessão/);
+  assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length),0);
+  await page.reload();
+  await page.getByText("Nenhum sintoma informado neste período.",{exact:true}).waitFor();
+  assert.equal(await page.getByText("Synthetic browser example",{exact:true}).count(),0);
+  await page.goto(origin+"/peso?from=2026-09-12&to=2026-09-13");
+  await page.getByText("Sem medições de peso neste período",{exact:true}).waitFor();
+  assert.match(await summary.innerText(),/Uma avaliação: variações não disponíveis/);
+  assert.equal(await timeline.getByRole("listitem").count(),1);
+  await page.getByRole("checkbox",{name:"Exibir aplicações relatadas de tirzepatida"}).check();
+  assert.equal(await weight.locator(".application-reference-line").count(),1);
+  assert.equal(await weight.locator(".recharts-line-dot").count(),0);
+  await page.goto(origin+"/peso?from=2026-09-15&to=2026-09-17");
+  await page.getByText("Sem avaliações neste período",{exact:true}).waitFor();
+  assert.match(await summary.innerText(),/Sem avaliações neste período; nenhuma variação calculada/);
+  assert.equal(await timeline.getByRole("listitem").count(),1);
+  await page.goto(origin+"/peso?from=2026-09-28&to=2026-10-03");
+  await timeline.getByRole("button",{name:"29/09/2026 · 10 mg"}).waitFor();
+  assert.equal(await timeline.getByRole("listitem").count(),2);
+  assert.match(await summary.innerText(),/90 kg/);
+  assert.deepEqual(errors,[]);
+  assert.equal(external,0);
+  console.log("PASS: source-specific summaries/plots; six applications and details; metric selector/null muscle; empty/single/filtered periods; independent markers; symptom reset; keyboard; 1440/768/390 layouts; screenshots; no storage/external requests. Heights: "+JSON.stringify(heights));
+} finally {await browser.close();}

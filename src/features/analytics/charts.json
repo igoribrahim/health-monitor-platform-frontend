@@ -1,0 +1,1261 @@
+{
+  "heart": {
+    "from_at": "2026-09-01T00:00:00Z",
+    "to_at": "2026-10-01T00:00:00Z",
+    "metric": "heart_rate",
+    "unit": "bpm",
+    "timezone": "UTC",
+    "series": [
+      {
+        "source_key": "synthetic-heart",
+        "source": "Sensor de demonstração",
+        "points": [
+          {
+            "date": "2026-09-01",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-02",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-03",
+            "count": 3,
+            "minimum": "72",
+            "maximum": "92",
+            "mean": "82",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-04",
+            "count": 3,
+            "minimum": "73",
+            "maximum": "93",
+            "mean": "83",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-05",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-06",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-07",
+            "count": 3,
+            "minimum": "72",
+            "maximum": "92",
+            "mean": "82",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-08",
+            "count": 3,
+            "minimum": "73",
+            "maximum": "93",
+            "mean": "83",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-09",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-10",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-11",
+            "count": 3,
+            "minimum": "72",
+            "maximum": "92",
+            "mean": "82",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-12",
+            "count": 3,
+            "minimum": "73",
+            "maximum": "93",
+            "mean": "83",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-13",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-14",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-15",
+            "count": 3,
+            "minimum": "72",
+            "maximum": "92",
+            "mean": "82",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-16",
+            "count": 3,
+            "minimum": "73",
+            "maximum": "93",
+            "mean": "83",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-17",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-18",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-19",
+            "count": 3,
+            "minimum": "72",
+            "maximum": "92",
+            "mean": "82",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-20",
+            "count": 3,
+            "minimum": "73",
+            "maximum": "93",
+            "mean": "83",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-21",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-22",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-23",
+            "count": 3,
+            "minimum": "72",
+            "maximum": "92",
+            "mean": "82",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-24",
+            "count": 3,
+            "minimum": "73",
+            "maximum": "93",
+            "mean": "83",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-25",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-26",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-27",
+            "count": 3,
+            "minimum": "72",
+            "maximum": "92",
+            "mean": "82",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-28",
+            "count": 3,
+            "minimum": "73",
+            "maximum": "93",
+            "mean": "83",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-29",
+            "count": 3,
+            "minimum": "70",
+            "maximum": "90",
+            "mean": "80",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-30",
+            "count": 3,
+            "minimum": "71",
+            "maximum": "91",
+            "mean": "81",
+            "rejected": 0
+          }
+        ]
+      }
+    ]
+  },
+  "resting": {
+    "from_at": "2026-09-01T00:00:00Z",
+    "to_at": "2026-10-01T00:00:00Z",
+    "metric": "resting_heart_rate",
+    "unit": "bpm",
+    "timezone": "UTC",
+    "series": [
+      {
+        "source_key": "synthetic-heart",
+        "source": "Sensor de demonstração",
+        "points": [
+          {
+            "date": "2026-09-01",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-02",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-03",
+            "count": 3,
+            "minimum": "60",
+            "maximum": "80",
+            "mean": "70",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-04",
+            "count": 3,
+            "minimum": "61",
+            "maximum": "81",
+            "mean": "71",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-05",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-06",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-07",
+            "count": 3,
+            "minimum": "60",
+            "maximum": "80",
+            "mean": "70",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-08",
+            "count": 3,
+            "minimum": "61",
+            "maximum": "81",
+            "mean": "71",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-09",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-10",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-11",
+            "count": 3,
+            "minimum": "60",
+            "maximum": "80",
+            "mean": "70",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-12",
+            "count": 3,
+            "minimum": "61",
+            "maximum": "81",
+            "mean": "71",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-13",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-14",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-15",
+            "count": 3,
+            "minimum": "60",
+            "maximum": "80",
+            "mean": "70",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-16",
+            "count": 3,
+            "minimum": "61",
+            "maximum": "81",
+            "mean": "71",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-17",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-18",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-19",
+            "count": 3,
+            "minimum": "60",
+            "maximum": "80",
+            "mean": "70",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-20",
+            "count": 3,
+            "minimum": "61",
+            "maximum": "81",
+            "mean": "71",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-21",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-22",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-23",
+            "count": 3,
+            "minimum": "60",
+            "maximum": "80",
+            "mean": "70",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-24",
+            "count": 3,
+            "minimum": "61",
+            "maximum": "81",
+            "mean": "71",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-25",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-26",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-27",
+            "count": 3,
+            "minimum": "60",
+            "maximum": "80",
+            "mean": "70",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-28",
+            "count": 3,
+            "minimum": "61",
+            "maximum": "81",
+            "mean": "71",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-29",
+            "count": 3,
+            "minimum": "58",
+            "maximum": "78",
+            "mean": "68",
+            "rejected": 0
+          },
+          {
+            "date": "2026-09-30",
+            "count": 3,
+            "minimum": "59",
+            "maximum": "79",
+            "mean": "69",
+            "rejected": 0
+          }
+        ]
+      }
+    ]
+  },
+  "sleep": {
+    "from_at": "2026-09-01T00:00:00Z",
+    "to_at": "2026-10-01T00:00:00Z",
+    "unit": "h",
+    "timezone": "UTC",
+    "series": [
+      {
+        "source_key": "synthetic-sleep",
+        "source": "Sono de demonstração",
+        "points": [
+          {
+            "date": "2026-09-02",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-03",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-04",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-05",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-06",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-07",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-08",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-09",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-10",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-11",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-12",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-13",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-14",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-15",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-16",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-17",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-18",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-19",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-20",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-21",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-22",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-23",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-24",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-25",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-26",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-27",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-28",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-29",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-09-30",
+            "asleep_hours": "7.0",
+            "core_hours": "3.0",
+            "deep_hours": "2.0",
+            "rem_hours": "2.0",
+            "limitations": [
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          },
+          {
+            "date": "2026-10-01",
+            "asleep_hours": null,
+            "core_hours": null,
+            "deep_hours": null,
+            "rem_hours": null,
+            "limitations": [
+              "partial_query_night",
+              "recorded_intervals_do_not_prove_complete_night"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "from_at": "2026-09-01T00:00:00Z",
+    "to_at": "2026-10-01T00:00:00Z",
+    "timezone": "UTC",
+    "unit": "count",
+    "series": [
+      {
+        "source_key": "synthetic-steps",
+        "source": "Passos de demonstração",
+        "days": [
+          {
+            "date": "2026-09-01",
+            "status": "available",
+            "steps": 4000,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4000
+          },
+          {
+            "date": "2026-09-02",
+            "status": "available",
+            "steps": 4050,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4050
+          },
+          {
+            "date": "2026-09-03",
+            "status": "available",
+            "steps": 4100,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4100
+          },
+          {
+            "date": "2026-09-04",
+            "status": "available",
+            "steps": 4150,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4150
+          },
+          {
+            "date": "2026-09-05",
+            "status": "available",
+            "steps": 4200,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4200
+          },
+          {
+            "date": "2026-09-06",
+            "status": "available",
+            "steps": 4250,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4250
+          },
+          {
+            "date": "2026-09-07",
+            "status": "available",
+            "steps": 4300,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4300
+          },
+          {
+            "date": "2026-09-08",
+            "status": "available",
+            "steps": 4350,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4350
+          },
+          {
+            "date": "2026-09-09",
+            "status": "available",
+            "steps": 4400,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4400
+          },
+          {
+            "date": "2026-09-10",
+            "status": "available",
+            "steps": 4450,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4450
+          },
+          {
+            "date": "2026-09-11",
+            "status": "available",
+            "steps": 4500,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4500
+          },
+          {
+            "date": "2026-09-12",
+            "status": "available",
+            "steps": 4550,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4550
+          },
+          {
+            "date": "2026-09-13",
+            "status": "available",
+            "steps": 4600,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4600
+          },
+          {
+            "date": "2026-09-14",
+            "status": "available",
+            "steps": 4650,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4650
+          },
+          {
+            "date": "2026-09-15",
+            "status": "available",
+            "steps": 4700,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4700
+          },
+          {
+            "date": "2026-09-16",
+            "status": "available",
+            "steps": 4750,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4750
+          },
+          {
+            "date": "2026-09-17",
+            "status": "available",
+            "steps": 4800,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4800
+          },
+          {
+            "date": "2026-09-18",
+            "status": "available",
+            "steps": 4850,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4850
+          },
+          {
+            "date": "2026-09-19",
+            "status": "available",
+            "steps": 4900,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4900
+          },
+          {
+            "date": "2026-09-20",
+            "status": "available",
+            "steps": 4950,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 4950
+          },
+          {
+            "date": "2026-09-21",
+            "status": "available",
+            "steps": 5000,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5000
+          },
+          {
+            "date": "2026-09-22",
+            "status": "available",
+            "steps": 5050,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5050
+          },
+          {
+            "date": "2026-09-23",
+            "status": "available",
+            "steps": 5100,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5100
+          },
+          {
+            "date": "2026-09-24",
+            "status": "available",
+            "steps": 5150,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5150
+          },
+          {
+            "date": "2026-09-25",
+            "status": "available",
+            "steps": 5200,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5200
+          },
+          {
+            "date": "2026-09-26",
+            "status": "available",
+            "steps": 5250,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5250
+          },
+          {
+            "date": "2026-09-27",
+            "status": "available",
+            "steps": 5300,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5300
+          },
+          {
+            "date": "2026-09-28",
+            "status": "available",
+            "steps": 5350,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5350
+          },
+          {
+            "date": "2026-09-29",
+            "status": "available",
+            "steps": 5400,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5400
+          },
+          {
+            "date": "2026-09-30",
+            "status": "available",
+            "steps": 5450,
+            "unit": "count",
+            "coverage": "complete_intervals",
+            "measurement_count": 1,
+            "source_count": 1,
+            "sources": [
+              "Passos de demonstração"
+            ],
+            "limitations": [],
+            "observed_steps": 5450
+          }
+        ]
+      }
+    ]
+  }
+}

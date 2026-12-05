@@ -1,0 +1,1950 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Health Monitor Platform Backend",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/v1/patients/me/health-summary": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Health Summary",
+        "operationId": "health_summary_api_v1_patients_me_health_summary_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthSummary"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/patients/me/weight-trend": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Weight Trend",
+        "operationId": "weight_trend_api_v1_patients_me_weight_trend_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WeightTrend"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Inclusive ISO date (midnight UTC) or timezone-aware instant."
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Exclusive ISO date or aware instant; at most 366 UTC days."
+          }
+        ]
+      }
+    },
+    "/api/v1/patients/me/activity-summary": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Activity Summary",
+        "operationId": "activity_summary_api_v1_patients_me_activity_summary_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActivitySummary"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Inclusive ISO date (midnight UTC) or timezone-aware instant."
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Exclusive ISO date or aware instant; at most 366 UTC days."
+          }
+        ]
+      }
+    },
+    "/api/v1/patients/me/data-quality": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Data Quality",
+        "operationId": "data_quality_api_v1_patients_me_data_quality_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DataQuality"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/patients/me/heart-rate-trend": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Heart Rate Trend",
+        "operationId": "heart_rate_trend_api_v1_patients_me_heart_rate_trend_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HeartTrend"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Inclusive ISO date (midnight UTC) or timezone-aware instant."
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Exclusive ISO date or aware instant; at most 366 UTC days."
+          }
+        ]
+      }
+    },
+    "/api/v1/patients/me/resting-heart-rate-trend": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Resting Heart Rate Trend",
+        "operationId": "resting_heart_rate_trend_api_v1_patients_me_resting_heart_rate_trend_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HeartTrend"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Inclusive ISO date (midnight UTC) or timezone-aware instant."
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Exclusive ISO date or aware instant; at most 366 UTC days."
+          }
+        ]
+      }
+    },
+    "/api/v1/patients/me/sleep-nights": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Sleep Nights",
+        "operationId": "sleep_nights_api_v1_patients_me_sleep_nights_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SleepNights"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Inclusive ISO date (midnight UTC) or timezone-aware instant."
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Exclusive ISO date or aware instant; at most 366 UTC days."
+          }
+        ]
+      }
+    },
+    "/api/v1/patients/me/steps-by-source": {
+      "get": {
+        "tags": [
+          "health analytics"
+        ],
+        "summary": "Steps By Source",
+        "operationId": "steps_by_source_api_v1_patients_me_steps_by_source_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StepsBySource"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Inclusive ISO date (midnight UTC) or timezone-aware instant."
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Exclusive ISO date or aware instant; at most 366 UTC days."
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ActivityDay": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "missing",
+              "stale",
+              "ambiguous_sources",
+              "insufficient_data"
+            ],
+            "title": "Status"
+          },
+          "steps": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Steps"
+          },
+          "unit": {
+            "type": "string",
+            "const": "count",
+            "title": "Unit",
+            "default": "count"
+          },
+          "coverage": {
+            "type": "string",
+            "enum": [
+              "none",
+              "partial_intervals",
+              "complete_intervals",
+              "indeterminate"
+            ],
+            "title": "Coverage"
+          },
+          "measurement_count": {
+            "type": "integer",
+            "title": "Measurement Count"
+          },
+          "source_count": {
+            "type": "integer",
+            "title": "Source Count"
+          },
+          "sources": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sources"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "status",
+          "coverage",
+          "measurement_count",
+          "source_count",
+          "sources"
+        ],
+        "title": "ActivityDay"
+      },
+      "ActivitySummary": {
+        "properties": {
+          "from_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "From At"
+          },
+          "to_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "To At"
+          },
+          "timezone": {
+            "type": "string",
+            "const": "UTC",
+            "title": "Timezone",
+            "default": "UTC"
+          },
+          "days": {
+            "items": {
+              "$ref": "#/components/schemas/ActivityDay"
+            },
+            "type": "array",
+            "title": "Days"
+          },
+          "days_with_records": {
+            "type": "integer",
+            "title": "Days With Records"
+          },
+          "days_without_records": {
+            "type": "integer",
+            "title": "Days Without Records"
+          },
+          "days_with_reliable_totals": {
+            "type": "integer",
+            "title": "Days With Reliable Totals"
+          },
+          "coverage_percent": {
+            "type": "string",
+            "title": "Coverage Percent"
+          }
+        },
+        "type": "object",
+        "required": [
+          "from_at",
+          "to_at",
+          "days",
+          "days_with_records",
+          "days_without_records",
+          "days_with_reliable_totals",
+          "coverage_percent"
+        ],
+        "title": "ActivitySummary",
+        "examples": [
+          {
+            "coverage_percent": "0.00",
+            "days": [
+              {
+                "coverage": "none",
+                "date": "2026-01-01",
+                "limitations": [],
+                "measurement_count": 0,
+                "source_count": 0,
+                "sources": [],
+                "status": "missing",
+                "unit": "count"
+              }
+            ],
+            "days_with_records": 0,
+            "days_with_reliable_totals": 0,
+            "days_without_records": 1,
+            "from_at": "2026-01-01T00:00:00Z",
+            "timezone": "UTC",
+            "to_at": "2026-01-02T00:00:00Z"
+          }
+        ]
+      },
+      "Administration": {
+        "properties": {
+          "medication": {
+            "type": "string",
+            "maxLength": 150,
+            "minLength": 1,
+            "title": "Medication"
+          },
+          "administered_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Administered On"
+          },
+          "dose_mg": {
+            "type": "string",
+            "title": "Dose Mg"
+          },
+          "source": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Source"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 5000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          },
+          "phase_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phase Id"
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "medication",
+          "administered_on",
+          "dose_mg",
+          "source",
+          "id",
+          "created_at",
+          "updated_at"
+        ],
+        "title": "Administration"
+      },
+      "AdministrationCreate": {
+        "properties": {
+          "medication": {
+            "type": "string",
+            "maxLength": 150,
+            "minLength": 1,
+            "title": "Medication"
+          },
+          "administered_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Administered On"
+          },
+          "dose_mg": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Dose Mg"
+          },
+          "source": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Source"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 5000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          },
+          "phase_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phase Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "medication",
+          "administered_on",
+          "dose_mg",
+          "source"
+        ],
+        "title": "AdministrationCreate"
+      },
+      "DataQuality": {
+        "properties": {
+          "evaluated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Evaluated At"
+          },
+          "timezone": {
+            "type": "string",
+            "const": "UTC",
+            "title": "Timezone",
+            "default": "UTC"
+          },
+          "metrics": {
+            "items": {
+              "$ref": "#/components/schemas/MetricQuality"
+            },
+            "type": "array",
+            "title": "Metrics"
+          }
+        },
+        "type": "object",
+        "required": [
+          "evaluated_at",
+          "metrics"
+        ],
+        "title": "DataQuality",
+        "examples": [
+          {
+            "evaluated_at": "2026-01-03T00:00:00Z",
+            "metrics": [
+              {
+                "count": 0,
+                "limitations": [],
+                "metric": "weight",
+                "source_count": 0,
+                "status": "missing"
+              }
+            ],
+            "timezone": "UTC"
+          }
+        ]
+      },
+      "DoseChange": {
+        "properties": {
+          "administration_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Administration Id"
+          },
+          "previous_administration_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Previous Administration Id"
+          },
+          "administered_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Administered On"
+          },
+          "medication": {
+            "type": "string",
+            "title": "Medication"
+          },
+          "previous_dose_mg": {
+            "type": "string",
+            "title": "Previous Dose Mg"
+          },
+          "dose_mg": {
+            "type": "string",
+            "title": "Dose Mg"
+          }
+        },
+        "type": "object",
+        "required": [
+          "administration_id",
+          "previous_administration_id",
+          "administered_on",
+          "medication",
+          "previous_dose_mg",
+          "dose_mg"
+        ],
+        "title": "DoseChange"
+      },
+      "GrantInput": {
+        "properties": {
+          "clinician_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Clinician Id"
+          },
+          "expires_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expires At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "clinician_id"
+        ],
+        "title": "GrantInput"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "HealthResponse": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok",
+            "title": "Status",
+            "default": "ok"
+          }
+        },
+        "type": "object",
+        "title": "HealthResponse"
+      },
+      "HealthSummary": {
+        "properties": {
+          "evaluated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Evaluated At"
+          },
+          "latest_weight": {
+            "$ref": "#/components/schemas/Indicator"
+          },
+          "latest_resting_heart_rate": {
+            "$ref": "#/components/schemas/Indicator"
+          },
+          "latest_sleep": {
+            "$ref": "#/components/schemas/Indicator"
+          },
+          "last_steps_record": {
+            "$ref": "#/components/schemas/Indicator"
+          },
+          "metrics": {
+            "items": {
+              "$ref": "#/components/schemas/MetricQuality"
+            },
+            "type": "array",
+            "title": "Metrics"
+          },
+          "last_import_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Import At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "evaluated_at",
+          "latest_weight",
+          "latest_resting_heart_rate",
+          "latest_sleep",
+          "last_steps_record",
+          "metrics",
+          "last_import_at"
+        ],
+        "title": "HealthSummary",
+        "examples": [
+          {
+            "evaluated_at": "2026-01-03T00:00:00Z",
+            "last_steps_record": {
+              "status": "missing",
+              "unit": "count"
+            },
+            "latest_resting_heart_rate": {
+              "status": "missing",
+              "unit": "bpm"
+            },
+            "latest_sleep": {
+              "status": "missing"
+            },
+            "latest_weight": {
+              "end_at": "2026-01-02T12:00:00Z",
+              "source": "Synthetic Scale",
+              "status": "available",
+              "timestamp": "2026-01-02T12:00:00Z",
+              "unit": "kg",
+              "value": "70.000000000000"
+            },
+            "metrics": []
+          }
+        ]
+      },
+      "HeartDay": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          },
+          "minimum": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum"
+          },
+          "maximum": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum"
+          },
+          "mean": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mean"
+          },
+          "rejected": {
+            "type": "integer",
+            "title": "Rejected"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "count",
+          "minimum",
+          "maximum",
+          "mean",
+          "rejected"
+        ],
+        "title": "HeartDay"
+      },
+      "HeartSeries": {
+        "properties": {
+          "source_key": {
+            "type": "string",
+            "title": "Source Key"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/HeartDay"
+            },
+            "type": "array",
+            "title": "Points"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source_key",
+          "source",
+          "points"
+        ],
+        "title": "HeartSeries"
+      },
+      "HeartTrend": {
+        "properties": {
+          "from_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "From At"
+          },
+          "to_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "To At"
+          },
+          "metric": {
+            "type": "string",
+            "title": "Metric"
+          },
+          "unit": {
+            "type": "string",
+            "title": "Unit",
+            "default": "bpm"
+          },
+          "timezone": {
+            "type": "string",
+            "title": "Timezone",
+            "default": "UTC"
+          },
+          "series": {
+            "items": {
+              "$ref": "#/components/schemas/HeartSeries"
+            },
+            "type": "array",
+            "title": "Series"
+          }
+        },
+        "type": "object",
+        "required": [
+          "from_at",
+          "to_at",
+          "metric"
+        ],
+        "title": "HeartTrend"
+      },
+      "Indicator": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "missing",
+              "stale",
+              "ambiguous_sources",
+              "insufficient_data"
+            ],
+            "title": "Status"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "timestamp": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Timestamp"
+          },
+          "end_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End At"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "status"
+        ],
+        "title": "Indicator"
+      },
+      "Measurement": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Timestamp"
+          },
+          "original_start": {
+            "type": "string",
+            "title": "Original Start"
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "weight",
+              "body_fat_kg",
+              "body_fat_percent",
+              "muscle_mass"
+            ],
+            "title": "Metric"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "source_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Source Id"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "timestamp",
+          "original_start",
+          "metric",
+          "value",
+          "unit",
+          "source_id",
+          "source"
+        ],
+        "title": "Measurement"
+      },
+      "MetricQuality": {
+        "properties": {
+          "metric": {
+            "type": "string",
+            "title": "Metric"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          },
+          "first_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First At"
+          },
+          "last_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last At"
+          },
+          "source_count": {
+            "type": "integer",
+            "title": "Source Count",
+            "default": 0
+          },
+          "days_with_record_starts": {
+            "type": "integer",
+            "title": "Days With Record Starts",
+            "default": 0
+          },
+          "days_without_record_starts": {
+            "type": "integer",
+            "title": "Days Without Record Starts",
+            "default": 0
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "missing",
+              "stale",
+              "ambiguous_sources",
+              "insufficient_data"
+            ],
+            "title": "Status"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "metric",
+          "count",
+          "status"
+        ],
+        "title": "MetricQuality"
+      },
+      "PatientSelection": {
+        "properties": {
+          "patient_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Patient Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "patient_id"
+        ],
+        "title": "PatientSelection"
+      },
+      "Phase": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 150,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "started_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Started On"
+          },
+          "ended_on": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ended On"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 5000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "started_on",
+          "id",
+          "created_at",
+          "updated_at"
+        ],
+        "title": "Phase"
+      },
+      "PhaseCreate": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 150,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "started_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Started On"
+          },
+          "ended_on": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ended On"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 5000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "started_on"
+        ],
+        "title": "PhaseCreate"
+      },
+      "SleepNight": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "asleep_hours": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Asleep Hours"
+          },
+          "core_hours": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Core Hours"
+          },
+          "deep_hours": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Deep Hours"
+          },
+          "rem_hours": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rem Hours"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date"
+        ],
+        "title": "SleepNight"
+      },
+      "SleepNights": {
+        "properties": {
+          "from_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "From At"
+          },
+          "to_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "To At"
+          },
+          "unit": {
+            "type": "string",
+            "title": "Unit",
+            "default": "h"
+          },
+          "timezone": {
+            "type": "string",
+            "title": "Timezone",
+            "default": "UTC"
+          },
+          "series": {
+            "items": {
+              "$ref": "#/components/schemas/SleepSeries"
+            },
+            "type": "array",
+            "title": "Series"
+          }
+        },
+        "type": "object",
+        "required": [
+          "from_at",
+          "to_at"
+        ],
+        "title": "SleepNights"
+      },
+      "SleepSeries": {
+        "properties": {
+          "source_key": {
+            "type": "string",
+            "title": "Source Key"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/SleepNight"
+            },
+            "type": "array",
+            "title": "Points"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source_key",
+          "source",
+          "points"
+        ],
+        "title": "SleepSeries"
+      },
+      "StepDay": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "missing",
+              "stale",
+              "ambiguous_sources",
+              "insufficient_data"
+            ],
+            "title": "Status"
+          },
+          "steps": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Steps"
+          },
+          "unit": {
+            "type": "string",
+            "const": "count",
+            "title": "Unit",
+            "default": "count"
+          },
+          "coverage": {
+            "type": "string",
+            "enum": [
+              "none",
+              "partial_intervals",
+              "complete_intervals",
+              "indeterminate"
+            ],
+            "title": "Coverage"
+          },
+          "measurement_count": {
+            "type": "integer",
+            "title": "Measurement Count"
+          },
+          "source_count": {
+            "type": "integer",
+            "title": "Source Count"
+          },
+          "sources": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sources"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations",
+            "default": []
+          },
+          "observed_steps": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed Steps"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "status",
+          "coverage",
+          "measurement_count",
+          "source_count",
+          "sources"
+        ],
+        "title": "StepDay"
+      },
+      "StepSeries": {
+        "properties": {
+          "source_key": {
+            "type": "string",
+            "title": "Source Key"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "days": {
+            "items": {
+              "$ref": "#/components/schemas/StepDay"
+            },
+            "type": "array",
+            "title": "Days"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source_key",
+          "source",
+          "days"
+        ],
+        "title": "StepSeries"
+      },
+      "StepsBySource": {
+        "properties": {
+          "from_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "From At"
+          },
+          "to_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "To At"
+          },
+          "timezone": {
+            "type": "string",
+            "title": "Timezone",
+            "default": "UTC"
+          },
+          "unit": {
+            "type": "string",
+            "title": "Unit",
+            "default": "count"
+          },
+          "series": {
+            "items": {
+              "$ref": "#/components/schemas/StepSeries"
+            },
+            "type": "array",
+            "title": "Series"
+          }
+        },
+        "type": "object",
+        "required": [
+          "from_at",
+          "to_at"
+        ],
+        "title": "StepsBySource"
+      },
+      "TimelineMetadata": {
+        "properties": {
+          "period": {
+            "type": "string",
+            "enum": [
+              "30d",
+              "60d",
+              "90d",
+              "all"
+            ],
+            "title": "Period"
+          },
+          "as_of": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of"
+          },
+          "from_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "From Date"
+          },
+          "timezone": {
+            "type": "string",
+            "title": "Timezone",
+            "default": "UTC"
+          },
+          "sources": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sources"
+          },
+          "measurement_count": {
+            "type": "integer",
+            "title": "Measurement Count"
+          },
+          "administration_count": {
+            "type": "integer",
+            "title": "Administration Count"
+          },
+          "first_measurement_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First Measurement At"
+          },
+          "last_measurement_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Measurement At"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "period",
+          "as_of",
+          "from_date",
+          "sources",
+          "measurement_count",
+          "administration_count",
+          "first_measurement_at",
+          "last_measurement_at",
+          "limitations"
+        ],
+        "title": "TimelineMetadata"
+      },
+      "TreatmentTimeline": {
+        "properties": {
+          "measurements": {
+            "items": {
+              "$ref": "#/components/schemas/Measurement"
+            },
+            "type": "array",
+            "title": "Measurements"
+          },
+          "administrations": {
+            "items": {
+              "$ref": "#/components/schemas/Administration"
+            },
+            "type": "array",
+            "title": "Administrations"
+          },
+          "dose_changes": {
+            "items": {
+              "$ref": "#/components/schemas/DoseChange"
+            },
+            "type": "array",
+            "title": "Dose Changes"
+          },
+          "phases": {
+            "items": {
+              "$ref": "#/components/schemas/Phase"
+            },
+            "type": "array",
+            "title": "Phases"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/TimelineMetadata"
+          }
+        },
+        "type": "object",
+        "required": [
+          "measurements",
+          "administrations",
+          "dose_changes",
+          "phases",
+          "metadata"
+        ],
+        "title": "TreatmentTimeline"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "WeightPoint": {
+        "properties": {
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Timestamp"
+          },
+          "end_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "End At"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "unit": {
+            "type": "string",
+            "const": "kg",
+            "title": "Unit",
+            "default": "kg"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          }
+        },
+        "type": "object",
+        "required": [
+          "timestamp",
+          "end_at",
+          "value",
+          "source"
+        ],
+        "title": "WeightPoint"
+      },
+      "WeightTrend": {
+        "properties": {
+          "from_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "From At"
+          },
+          "to_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "To At"
+          },
+          "unit": {
+            "type": "string",
+            "const": "kg",
+            "title": "Unit",
+            "default": "kg"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "missing",
+              "stale",
+              "ambiguous_sources",
+              "insufficient_data"
+            ],
+            "title": "Status"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/WeightPoint"
+            },
+            "type": "array",
+            "title": "Points"
+          },
+          "change_kg": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Change Kg"
+          },
+          "change_percent": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Change Percent"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "from_at",
+          "to_at",
+          "status",
+          "count",
+          "points"
+        ],
+        "title": "WeightTrend",
+        "examples": [
+          {
+            "count": 1,
+            "from_at": "2026-01-01T00:00:00Z",
+            "limitations": [
+              "insufficient_distinct_times"
+            ],
+            "points": [
+              {
+                "end_at": "2026-01-01T12:00:00Z",
+                "source": "Synthetic Scale",
+                "timestamp": "2026-01-01T12:00:00Z",
+                "unit": "kg",
+                "value": "70.000000000000"
+              }
+            ],
+            "status": "insufficient_data",
+            "to_at": "2026-01-03T00:00:00Z",
+            "unit": "kg"
+          }
+        ]
+      }
+    },
+    "securitySchemes": {
+      "HTTPBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}
