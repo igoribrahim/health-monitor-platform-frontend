@@ -1,0 +1,1135 @@
+{
+  "sprint": "9.3B.1",
+  "review_date": "2026-12-25",
+  "package_json_changed": false,
+  "direct_dependency_changes": 0,
+  "changed_lock_entries": 57,
+  "package_names": 40,
+  "notes": [
+    "Path additions/removals include npm hoisting of the coordinated typescript-eslint subtree; original and new package versions are recorded separately.",
+    "No overrides, new registry, forced incompatible resolution or application source changes.",
+    "Temporary exact solver constraints existed only in the isolated source copy and were removed before reproducibility validation.",
+    "Original compatible unrelated minimatch/brace-expansion, ignore and Next postcss artifacts were restored; npm revalidated the supported graph before clean npm ci."
+  ],
+  "changes": [
+    {
+      "path": "node_modules/@babel/core/node_modules/semver",
+      "package": "semver",
+      "previous_version_at_path": "6.3.1",
+      "new_version_at_path": "6.3.2",
+      "previous_package_versions": [
+        "6.3.1",
+        "7.8.5"
+      ],
+      "new_package_versions": [
+        "6.3.2",
+        "7.8.6"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Runtime sharp/Next 7.x and development Babel/ESLint/node-exports-info 6.x security patches within existing ranges.",
+      "advisory": "GHSA-rfgr-cjwv-66j6",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+      "new_integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
+    },
+    {
+      "path": "node_modules/@babel/helper-compilation-targets/node_modules/semver",
+      "package": "semver",
+      "previous_version_at_path": "6.3.1",
+      "new_version_at_path": "6.3.2",
+      "previous_package_versions": [
+        "6.3.1",
+        "7.8.5"
+      ],
+      "new_package_versions": [
+        "6.3.2",
+        "7.8.6"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Runtime sharp/Next 7.x and development Babel/ESLint/node-exports-info 6.x security patches within existing ranges.",
+      "advisory": "GHSA-rfgr-cjwv-66j6",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+      "new_integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
+    },
+    {
+      "path": "node_modules/@isaacs/nonrecursive-glob-match",
+      "package": "@isaacs/nonrecursive-glob-match",
+      "previous_version_at_path": null,
+      "new_version_at_path": "1.1.0",
+      "previous_package_versions": [],
+      "new_package_versions": [
+        "1.1.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Required ^1.1.0 by patched minimatch 11; new necessary development-only child.",
+      "advisory": "minimatch advisories (parent)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw=="
+    },
+    {
+      "path": "node_modules/@oxc-project/types",
+      "package": "@oxc-project/types",
+      "previous_version_at_path": "0.155.0",
+      "new_version_at_path": "0.156.0",
+      "previous_package_versions": [
+        "0.155.0"
+      ],
+      "new_package_versions": [
+        "0.156.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Required exact 0.156.0 by updated rolldown.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-SeE8JPwW1xs1tHeNycjUtUBdhorRa8o4jlvjwk49R7/Z291i+4DQa7JJIgOm/TaYQZx+QrPQbVJ/9c8dMIZN8Q==",
+      "new_integrity": "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-android-arm-eabi",
+      "package": "@rolldown/binding-android-arm-eabi",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-aLcgK9gIJ3YRvrrtfSBbRa27F5WrpiTaPulnFpsHPxpUHgFlSgnU4854MHwoRGEBhfRJDWCS2WQ7lIjskE9Olw==",
+      "new_integrity": "sha512-ubTG+4KlidvioxjOFdsdEa2F6JVGZb8m2ByJUqQ7fYzUeT1cEn194POcsQ10PKH4p//q0YQn4SB3YpSuzcA1Yg=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-android-arm64",
+      "package": "@rolldown/binding-android-arm64",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-xD7DdZCrbThKuxNg7ooQmvp07ys4J/pnSEMTG3/OdOWl6daC67m/Q4fL78sRHMxTH/N4fGUbYhcPM0MF5WFHkg==",
+      "new_integrity": "sha512-2Xa1t/JeFGTZn5TbzgPppcCftF8sCVnTNvrIvoSdcZhoFzAuVy1L3xxQUQ4sfWDtwVzg1u6Yi1R3SlJugRNV2Q=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-darwin-arm64",
+      "package": "@rolldown/binding-darwin-arm64",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-m2WuQ6r0B4OTYxyPpNLtXaMRbRDUbG8YQV2Q3KTdSSK8Th6KHCnC8jVCJt8bvYeSB5WivkkNbc85mKadaSdOxA==",
+      "new_integrity": "sha512-iUzw9HshVvrWci9gVXjxWS7/M/IcLvNo67vu2c/w9zKBz4hIvPRixdUpIW/iCfhldLaq9ER2hecsI9UY5z0/yA=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-darwin-x64",
+      "package": "@rolldown/binding-darwin-x64",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-5RtnsHM36nodM9WbMy+zip0LGS/G+y5wro5RHrpOlr4ac24+1zSi9kiV2MP1myZeZ/ifEHfulQcWjnAXzc2C2A==",
+      "new_integrity": "sha512-XuDHFzbFEtZl0QGJi92+fmG67tfnp1iZ9VOeDkwasGyTq2VG3/5PnJnvAr+MTzFh/rNScJ3VhN+XpZyyGsN7Jw=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-freebsd-x64",
+      "package": "@rolldown/binding-freebsd-x64",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-g3l09pyFqhu+135JKkbkwiKGQmwU5hUMUPJ4VdBADvuqR8d33L6H578rh8m7rtxbdp+VmX/+nzI7nvhSZlzpUQ==",
+      "new_integrity": "sha512-MM8opLfsLK15oEXDz6iBc0t3ahu+ew9jsAmha+ovZ33hSwYgqo7YmpRITqFTfW7xA71BLEQ3jJdTsaCmhB1c9w=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-arm-gnueabihf",
+      "package": "@rolldown/binding-linux-arm-gnueabihf",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-nIe3VugI97nGQtspPxDqA4sXMUpeiocKIP/CqpY/u/vgbT+alX+cVxu1C/oVBPKg4feNTmYovE91v4DgXvXNwQ==",
+      "new_integrity": "sha512-J6EoCWiy5RnFQzHrKyHXXevZ9lukQfGpnchX/zG/k/WC2nc9O9XyS1JgA8kI9VxMFggMbCPjpv7LcikriXfehw=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-arm64-gnu",
+      "package": "@rolldown/binding-linux-arm64-gnu",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-iTBjXx+B5QSvgI89lJfmqh4wTh8NabR1YZIIN3hNx4zSG0EVfVqkOvLulNpG4251pbd6/IAmZ/LefVk1Y4rPhw==",
+      "new_integrity": "sha512-HIkFuLF7CdDeki+1aCZLLbLq0hk/PHntb+z4/YCTo47JbksTD6jJEELIz92tYROmDmvMrNqUMqBi71BkJLDR+A=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-arm64-musl",
+      "package": "@rolldown/binding-linux-arm64-musl",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-uN26XOnVR7rqQupG3V9oAG2EGGatWjcJHOeDOHUFCh4TBWmP2tHTFoVN13aYbwfm0aHqJAEmcwhAu6sooIjfqQ==",
+      "new_integrity": "sha512-4oqWItLLYt7IceOnElCct8T2ek5p7PmD7LN04TRJRXGo5f3HtKTgGH6PhYRFK4C2ICkq/LMUU0BVPvvlAKhm8g=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-ppc64-gnu",
+      "package": "@rolldown/binding-linux-ppc64-gnu",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-9nWkcdd+H+XhaA3fQIwpHnKIrfx/PQ6rO0pivr78Og07tXlUlctBBJoEYLPfhTmCR/QxEVdn6uPjHV5SymPhdw==",
+      "new_integrity": "sha512-+AkRly5SrCEgnPhGRfub7pucASYEC2fTsxZg7VCcnozpA2+Wn/gCYy1t7LuJS67/xyJu/7noYBJncDUkbwgw2A=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-s390x-gnu",
+      "package": "@rolldown/binding-linux-s390x-gnu",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-Ggh0ciFjLwIusLSLz7LZYEaGdxOAUJXI+Qu5JCbhPJJHEt8vP+IjRATTJheiJsdzzTYgUiHUiw3X1Ea3ZpMBdA==",
+      "new_integrity": "sha512-Ttg1r9vVykMnQrE/GwYO9icKtXiuiMfRe/w74xJkeoVuvhRG+WtT6LEMOf58Yl63yd77lhHzO8Y55R8CC3XALA=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-x64-gnu",
+      "package": "@rolldown/binding-linux-x64-gnu",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-FHg60rS6DBePAYZ9X9F67x+JObFdmgn6tupA1C/a3B+CufFmTD4mX+e8M75tCiAO3foR/6xwVBI0KQiI7sn/rw==",
+      "new_integrity": "sha512-xX1Tt4o5jUMma0vJsXp5eRZA9nOuyigb2dKJMMzZRmzMxLYGE9PaKKSqHPzPvSQgM8ZOEacSTQwDQcwWfh0xmQ=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-x64-musl",
+      "package": "@rolldown/binding-linux-x64-musl",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-/cvV/7v5VGz/moiz0XKRj2dE8DzsKyhIu1KpOvJGPjRywg3yscON889UGvAe8zfiJLHup7VLjBduoGWi3HusWQ==",
+      "new_integrity": "sha512-4VVlGI5K2kociZlW3lSN8VjG3TW5yQIlAcfCdBXMgGjJxZll15Fa4ocRHXHvIVVnwlibCw/NQajJrNDiqqpiiw=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-openharmony-arm64",
+      "package": "@rolldown/binding-openharmony-arm64",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-MyzC5Hrv/sm+Z7TSGKP/j8001RO2xQm1zOpCNVL4j0cY/VhBZviludA2YFQ7i4lH6ZAXxQm0lcMdBzM+99mE7w==",
+      "new_integrity": "sha512-PApTsgH1jLYuyy3tSCz9De82Gq5qXwi7vImVZhEzTgX1C4150Cp5M2ZfL3pLvbCvbEHL0oJeC6pd6podtv8Y5w=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-win32-arm64-msvc",
+      "package": "@rolldown/binding-win32-arm64-msvc",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-+PgYiS+AH5omy6L45ZLxybasauJaj3M8buoT83D+nzPmCayXlxUV9hydhciCKVyIg0B/v0BtXPDE1uGqNwCPpg==",
+      "new_integrity": "sha512-J2XjWjx/SP+4x0H4r6dz3Vzb5WVkg7re40Do9K7HJ3sK2/xcmZrWwakXlSwaMvOkvruLJCD4CL/3wqsIR/thgg=="
+    },
+    {
+      "path": "node_modules/@rolldown/binding-win32-x64-msvc",
+      "package": "@rolldown/binding-win32-x64-msvc",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Matching platform binding exact 1.2.18 required by rolldown; optional OS/CPU artifacts retained for portable lock consistency.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-HFZd2QNQYn1JbIi+Hpd7H+r/lkWxcfIu28nirZ6eCn2LafuvmExMlb/P96Sfx5tf7pPArw39IdhmCF8vmV+NhQ==",
+      "new_integrity": "sha512-XwRJxRQvkuEtS0hIIt29QrqPJ+JzMJSNYHJw4ae/mc6uEarfRG1ceyg4HmmWiBdL/YCb6g7N5BLbSvmRJRYZHw=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/eslint-plugin",
+      "package": "@typescript-eslint/eslint-plugin",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-UkygMFer53Yzn29MCYFTHf34hGXf5KJhiDWfIm1tXtXRrym1CS6l5H9Y3yCtPWChpC0/f93H88gdj8tN0dd4kw=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/eslint-plugin/node_modules/ignore",
+      "package": "ignore",
+      "previous_version_at_path": null,
+      "new_version_at_path": "7.0.14",
+      "previous_package_versions": [
+        "5.3.2",
+        "7.0.14"
+      ],
+      "new_package_versions": [
+        "5.3.2",
+        "7.0.14"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Existing 7.0.14 artifact moved with hoisted ESLint plugin; satisfies ^7.0.5, no version update.",
+      "advisory": "minimatch advisories (upstream tooling)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-wCBiZ77u1tuWde6G/nfOtLaCTYcFDU5yCzARzK10y+rLhzYoL7a7yEemcopcc2Mzow7gZOIjnV2ym1NYmdiJOQ=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/parser",
+      "package": "@typescript-eslint/parser",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-AuL45bVcmssHfZ3Di3cs9Q0l4gBm4ZFVrJOQEE7VpqW+PVgQaEwSwazz4TVIiFabXkk6U51EprYDwqw+HR8ePw=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/project-service",
+      "package": "@typescript-eslint/project-service",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-/pEf8Rc4Mjk+qJnY0uO1+Gadeal8uv50xpuic+srG2vIVatA0XxvWMUeMtFvs6OCHqftiQ7/+qH4aehG5stzIA=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/scope-manager",
+      "package": "@typescript-eslint/scope-manager",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-lC/t6eMCZZQAAKZEYGL6RDVSuFehpdmMT6h+nJIjIa6oylN/PwDgDVtEIbB7O9xFfZYtZAYLoLlDNWKJhtF+uQ==",
+      "new_integrity": "sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/tsconfig-utils",
+      "package": "@typescript-eslint/tsconfig-utils",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/type-utils",
+      "package": "@typescript-eslint/type-utils",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-MOC9i4xy1F7KcDde7Ip8jf1SrRiALb2Km4UWxGNjUE2YlhjIEo1ayE27GHIwIQyfWuHTmEonQT14uyurlyC6aA=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/types",
+      "package": "@typescript-eslint/types",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-LmE5IhQet1BWOWEXqBrVtBPsMAOQ6Nzk35d+WLh3mk4EUF33sqlfxjio1MdYeSvKSG5skactKKuixBIKXhL4Rw==",
+      "new_integrity": "sha512-O/1ytYzflF16QDKXx4/qOXg1IuZp+n7hr9t+S0nv7N/2Tl8rJiNCshztV1gcSUvHbPtoX3+zmNbtSAyVbzxVfw=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree",
+      "package": "@typescript-eslint/typescript-estree",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion",
+      "package": "brace-expansion",
+      "previous_version_at_path": null,
+      "new_version_at_path": "5.0.12",
+      "previous_package_versions": [
+        "1.1.21",
+        "2.1.7",
+        "5.0.12"
+      ],
+      "new_package_versions": [
+        "1.1.21",
+        "2.1.7",
+        "5.0.12"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Existing compatible 5.0.12 artifact moved with parser subtree; no version update.",
+      "advisory": "minimatch advisories (parent)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion/node_modules/balanced-match",
+      "package": "balanced-match",
+      "previous_version_at_path": null,
+      "new_version_at_path": "4.0.4",
+      "previous_package_versions": [
+        "1.0.2",
+        "4.0.4"
+      ],
+      "new_package_versions": [
+        "1.0.2",
+        "4.0.4"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Existing compatible 4.0.4 artifact moved with brace-expansion; no version update.",
+      "advisory": "minimatch advisories (parent)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch",
+      "package": "minimatch",
+      "previous_version_at_path": null,
+      "new_version_at_path": "11.0.10",
+      "previous_package_versions": [
+        "10.2.6",
+        "3.1.5",
+        "5.1.9"
+      ],
+      "new_package_versions": [
+        "11.0.10",
+        "3.1.5",
+        "5.1.9"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Use 11.0.10 after candidate 11.0.8 failed fresh audit; upstream typescript-estree 8.73.0 accepts ^11.0.1. Preserve unrelated minimatch 3/5 paths.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4, GHSA-3924-r96c-gp9w",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/utils",
+      "package": "@typescript-eslint/utils",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-j2SVJJvVkXdUL0WcEzo4vEH1mO1vIi8KlVukcYA2MgMZvYN2LlZR4PmsW+GTSxSW24j6Q/EP7+MOifLtg5hmsA=="
+    },
+    {
+      "path": "node_modules/@typescript-eslint/visitor-keys",
+      "package": "@typescript-eslint/visitor-keys",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-SB8xqipSzZHUePCCLNeYxqnxq83X61/qzNhjQGbTfjxGZIeOEP7tBgWYX05Tcd6CgE02WdTJnh5b8kMZJ/+bnQ==",
+      "new_integrity": "sha512-k4lsFVpRZICbltkIEEH4hZRkwXkqDF1GHBpClKQOHQY+RkoZAAuyc1ci3I6p+CB6v3U4jaHIUshc4RzzQXZWLg=="
+    },
+    {
+      "path": "node_modules/cross-spawn",
+      "package": "cross-spawn",
+      "previous_version_at_path": "7.0.6",
+      "new_version_at_path": "7.1.1",
+      "previous_package_versions": [
+        "7.0.6"
+      ],
+      "new_package_versions": [
+        "7.1.1"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "ESLint process helper; all current advisories fixed by compatible 7.1.1 within ^7.0.6.",
+      "advisory": "GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==",
+      "new_integrity": "sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA=="
+    },
+    {
+      "path": "node_modules/entities",
+      "package": "entities",
+      "previous_version_at_path": "8.1.0",
+      "new_version_at_path": "9.0.0",
+      "previous_package_versions": [
+        "8.1.0"
+      ],
+      "new_package_versions": [
+        "9.0.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "parse5 8.1.1 requires ^9.0.0; transitive major explicitly supported by updated upstream parser.",
+      "advisory": "GHSA-wp8c-jm64-5g84 (parent parse5)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==",
+      "new_integrity": "sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg=="
+    },
+    {
+      "path": "node_modules/es-toolkit",
+      "package": "es-toolkit",
+      "previous_version_at_path": "1.53.0",
+      "new_version_at_path": "1.53.1",
+      "previous_package_versions": [
+        "1.53.0"
+      ],
+      "new_package_versions": [
+        "1.53.1"
+      ],
+      "dependency_type": "transitive",
+      "scope": "production-reachable (may also serve development)",
+      "reason": "Recharts runtime transitive security patch; parent ^1.39.3 accepts 1.53.1.",
+      "advisory": "GHSA-mc5p-3gj7-h877",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-3+AYXp9fmJ/UhHBMYj2/U+RaUouMD90SzoItyDOB2Za7W6dB7fQApFGnZPl2MF6K8/Tv1koh1JyirSx/kju6Pw==",
+      "new_integrity": "sha512-VhMc6IXmexu8iYFfL2aaAww6IvJTdHlqBLruLoEUs33YD4IcP5DdZcLOybMsMmmLsiy1c8PsiLsrM0DdIuuRUA=="
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/balanced-match",
+      "package": "balanced-match",
+      "previous_version_at_path": "4.0.4",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "1.0.2",
+        "4.0.4"
+      ],
+      "new_package_versions": [
+        "1.0.2",
+        "4.0.4"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Existing compatible 4.0.4 artifact moved with brace-expansion; no version update.",
+      "advisory": "minimatch advisories (parent)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/brace-expansion",
+      "package": "brace-expansion",
+      "previous_version_at_path": "5.0.12",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "1.1.21",
+        "2.1.7",
+        "5.0.12"
+      ],
+      "new_package_versions": [
+        "1.1.21",
+        "2.1.7",
+        "5.0.12"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Existing compatible 5.0.12 artifact moved with parser subtree; no version update.",
+      "advisory": "minimatch advisories (parent)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/ignore",
+      "package": "ignore",
+      "previous_version_at_path": "7.0.14",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "5.3.2",
+        "7.0.14"
+      ],
+      "new_package_versions": [
+        "5.3.2",
+        "7.0.14"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Existing 7.0.14 artifact moved with hoisted ESLint plugin; satisfies ^7.0.5, no version update.",
+      "advisory": "minimatch advisories (upstream tooling)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-wCBiZ77u1tuWde6G/nfOtLaCTYcFDU5yCzARzK10y+rLhzYoL7a7yEemcopcc2Mzow7gZOIjnV2ym1NYmdiJOQ==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/minimatch",
+      "package": "minimatch",
+      "previous_version_at_path": "10.2.6",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "10.2.6",
+        "3.1.5",
+        "5.1.9"
+      ],
+      "new_package_versions": [
+        "11.0.10",
+        "3.1.5",
+        "5.1.9"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Use 11.0.10 after candidate 11.0.8 failed fresh audit; upstream typescript-estree 8.73.0 accepts ^11.0.1. Preserve unrelated minimatch 3/5 paths.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4, GHSA-3924-r96c-gp9w",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint",
+      "package": "typescript-eslint",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-3Li9FfPmQp45nxEtFD1ZCrYFI3cYK5kpyNtmm1H7lMagm8u9sy6PTjy3ytwQZs7KNukOyKFHAZ6z6GjYFeaeXw==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/eslint-plugin",
+      "package": "@typescript-eslint/eslint-plugin",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-5CokTWXpmbylfFabsbvHC0CAw3XLaGnoa+nFJX5FR592h/LoZsENUE6p/rg5xvkKrFEXz6pYmgI29AgXc2N3BQ==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/eslint-plugin/node_modules/@typescript-eslint/type-utils",
+      "package": "@typescript-eslint/type-utils",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-iY2wlmyrXJmx4yxUGP3aYCFF3cA/6ShddOKmLU2dx7LnEykbAM8WThlxZEfd1NddqceF6eJmZUayxx9oKIYNlg==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/parser",
+      "package": "@typescript-eslint/parser",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-ZGwZP4OCfyA0AQTpEAMWz+rtX01DRhQWW5hB0ucKDEIX5U7jdmPSaMx94rQfaPAQzIYz2BimOgKOJtjfpRFQ9g==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/typescript-estree",
+      "package": "@typescript-eslint/typescript-estree",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-DAlUoUV93hIvrtIQLwCbmZQYVZwOMhiHJrOVUUIWicFZaIYjTRqlY3I/NZevfkLmSqkNHRu2qYDcq9lrn16oOQ==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/typescript-estree/node_modules/@typescript-eslint/project-service",
+      "package": "@typescript-eslint/project-service",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-fAuVMkwdO/huI8nyo/WKnNKf6Gag93S56Rh3Ts5mGcavwSdaN8tRg1gCeIGX8PF+nzp1BjGfO4gHhGzW1J6jTg==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/typescript-estree/node_modules/@typescript-eslint/tsconfig-utils",
+      "package": "@typescript-eslint/tsconfig-utils",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-e4D5R5vpeAEPBxT2BAzsFQL3sbwyeeeo5+aczgNSRK1V734jE7pTqaGFU+fXapWEQwnZbpFaTn32+Z8DwS6OTg==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/utils",
+      "package": "@typescript-eslint/utils",
+      "previous_version_at_path": "8.72.1",
+      "new_version_at_path": null,
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-5v5liypurJBFHCBNqh/RjsymAD+VWcE0djuGY/BUqp5fC3Qn+luWDEksjuTtWjPn6i5zQlUtkZCRG/CYG0yCkA==",
+      "new_integrity": null
+    },
+    {
+      "path": "node_modules/eslint-plugin-import/node_modules/semver",
+      "package": "semver",
+      "previous_version_at_path": "6.3.1",
+      "new_version_at_path": "6.3.2",
+      "previous_package_versions": [
+        "6.3.1",
+        "7.8.5"
+      ],
+      "new_package_versions": [
+        "6.3.2",
+        "7.8.6"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Runtime sharp/Next 7.x and development Babel/ESLint/node-exports-info 6.x security patches within existing ranges.",
+      "advisory": "GHSA-rfgr-cjwv-66j6",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+      "new_integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
+    },
+    {
+      "path": "node_modules/eslint-plugin-react/node_modules/semver",
+      "package": "semver",
+      "previous_version_at_path": "6.3.1",
+      "new_version_at_path": "6.3.2",
+      "previous_package_versions": [
+        "6.3.1",
+        "7.8.5"
+      ],
+      "new_package_versions": [
+        "6.3.2",
+        "7.8.6"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Runtime sharp/Next 7.x and development Babel/ESLint/node-exports-info 6.x security patches within existing ranges.",
+      "advisory": "GHSA-rfgr-cjwv-66j6",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+      "new_integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
+    },
+    {
+      "path": "node_modules/node-exports-info/node_modules/semver",
+      "package": "semver",
+      "previous_version_at_path": "6.3.1",
+      "new_version_at_path": "6.3.2",
+      "previous_package_versions": [
+        "6.3.1",
+        "7.8.5"
+      ],
+      "new_package_versions": [
+        "6.3.2",
+        "7.8.6"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Runtime sharp/Next 7.x and development Babel/ESLint/node-exports-info 6.x security patches within existing ranges.",
+      "advisory": "GHSA-rfgr-cjwv-66j6",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+      "new_integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
+    },
+    {
+      "path": "node_modules/parse5",
+      "package": "parse5",
+      "previous_version_at_path": "8.0.1",
+      "new_version_at_path": "8.1.1",
+      "previous_package_versions": [
+        "8.0.1"
+      ],
+      "new_package_versions": [
+        "8.1.1"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "jsdom test parser security minor within ^8.0.1.",
+      "advisory": "GHSA-wp8c-jm64-5g84",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-z1e/HMG90obSGeidlli3hj7cbocou0/wa5HacvI3ASx34PecNjNQeaHNo5WIZpWofN9kgkqV1q5YvXe3F0FoPw==",
+      "new_integrity": "sha512-EcR/6WDcU7b2N3vQSxKALCk9lXGtUMQxXio008OEMBE0kavu/7JLfBEeFPzi43nMqVDSbEn3QCK+BMCc9zO//w=="
+    },
+    {
+      "path": "node_modules/rolldown",
+      "package": "rolldown",
+      "previous_version_at_path": "1.2.15",
+      "new_version_at_path": "1.2.18",
+      "previous_package_versions": [
+        "1.2.15"
+      ],
+      "new_package_versions": [
+        "1.2.18"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Required by Vite 8.3.7: ~1.2.18; compatible patch.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-6odND+fel5zVw3I4Yc2e69gvguDnX0CAAGiNDZSq4ik5WUcaLrkD2GLuog0XcODbor31hZ5ayEMgVDno+KPV5g==",
+      "new_integrity": "sha512-C1uuT3UR60SShuCaPQFAAZyefJCWZlAKB02BV3BuPE2Rs4fevRQltEKoFO2tV5W9/eJhU5RieV6vJj3euulfNQ=="
+    },
+    {
+      "path": "node_modules/semver",
+      "package": "semver",
+      "previous_version_at_path": "7.8.5",
+      "new_version_at_path": "7.8.6",
+      "previous_package_versions": [
+        "6.3.1",
+        "7.8.5"
+      ],
+      "new_package_versions": [
+        "6.3.2",
+        "7.8.6"
+      ],
+      "dependency_type": "transitive",
+      "scope": "production-reachable (may also serve development)",
+      "reason": "Runtime sharp/Next 7.x and development Babel/ESLint/node-exports-info 6.x security patches within existing ranges.",
+      "advisory": "GHSA-rfgr-cjwv-66j6",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==",
+      "new_integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="
+    },
+    {
+      "path": "node_modules/typescript-eslint",
+      "package": "typescript-eslint",
+      "previous_version_at_path": null,
+      "new_version_at_path": "8.73.0",
+      "previous_package_versions": [
+        "8.72.1"
+      ],
+      "new_package_versions": [
+        "8.73.0"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Coordinated upstream 8.73.0 release: typescript-estree supports minimatch ^11.0.1; internal packages require matching versions. Same toolchain major; TypeScript 5.9.3 supported; native TypeScript peer optional and absent.",
+      "advisory": "GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 (transitive minimatch)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": null,
+      "new_integrity": "sha512-+EnKy9rkYPun4l+kG2bDuYWQ6y1tGVgdR/tY1U9AC6h21CjEwOoc7gsjwe0FXB8uWFzk4QiCFbuRWgX758PiAg=="
+    },
+    {
+      "path": "node_modules/vite",
+      "package": "vite",
+      "previous_version_at_path": "8.3.5",
+      "new_version_at_path": "8.3.7",
+      "previous_package_versions": [
+        "8.3.5"
+      ],
+      "new_package_versions": [
+        "8.3.7"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Vitest/plugin-react toolchain security patch within existing Vite 8 ranges.",
+      "advisory": "GHSA-p4f5-76q4-ffq7",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-z1YpjieJ9g0ebTmQpLBv/oq9E3F9EIlOe+7LahW8SrE3LTiG3udBRUXQOlYXP9b+IC2q2phHeVxj9xGlw34OEQ==",
+      "new_integrity": "sha512-oxh0dMxrayBr33ScJvvBJ2HBQ2jc1TBrXKR2NyL/MJ9WPuX19mN2DXWUmywKdyw5RFVQBo8hmtb2FMC0LHrnng=="
+    },
+    {
+      "path": "node_modules/vite/node_modules/postcss",
+      "package": "postcss",
+      "previous_version_at_path": "8.5.31",
+      "new_version_at_path": "8.5.32",
+      "previous_package_versions": [
+        "8.5.23",
+        "8.5.31"
+      ],
+      "new_package_versions": [
+        "8.5.23",
+        "8.5.32"
+      ],
+      "dependency_type": "transitive",
+      "scope": "development-only",
+      "reason": "Required ^8.5.32 by patched Vite; retain Next runtime root 8.5.23 unchanged.",
+      "advisory": "GHSA-p4f5-76q4-ffq7 (parent Vite)",
+      "compatibility_impact": "Supported upstream dependency range; clean npm ci, npm ls --all, lint/typecheck, 83 frontend tests, both builds and all three browser harnesses passed. No application compatibility edit.",
+      "previous_integrity": "sha512-YUbWYCgErwnMAVkjUnYa+KlMBzGpHwiIt/DE7f0G33AuX2LH9UcTk6KgWxd3zRU+pN3u/C+Xl3EnMLM4Hea7Sg==",
+      "new_integrity": "sha512-LJlKCCAUFKOuZxipUdYw1NzIITEsPcgyOG9LkvRJvuKj/bRzbuRY0ARXvL0pWGpsZvn8jku+LMep2eU0seHp8g=="
+    }
+  ]
+}

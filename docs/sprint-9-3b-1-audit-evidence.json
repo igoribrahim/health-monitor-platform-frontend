@@ -1,0 +1,636 @@
+{
+  "sprint": "9.3B.1",
+  "date": "2026-12-25",
+  "registry": "https://registry.npmjs.org/",
+  "node": "24.21.0",
+  "npm": "12.0.2",
+  "known_initial_unique_advisory_urls": 9,
+  "additional_candidate_advisory": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
+  "no_suppression": true,
+  "audit_records": [
+    {
+      "stage": "initial-audit-production",
+      "command": "npm audit --omit=dev --json",
+      "exit_status": 1,
+      "location": "original frontend before changes",
+      "captured_at_utc": "2026-12-25T14:49:13.533646+00:00",
+      "stdout_sha256": "e82c8af6f6451ba2c20ce7584e5b34d48cc650f13d9dcd2f716518f547946d47",
+      "response": {
+        "auditReportVersion": 2,
+        "vulnerabilities": {
+          "es-toolkit": {
+            "name": "es-toolkit",
+            "severity": "high",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1254465,
+                "name": "es-toolkit",
+                "dependency": "es-toolkit",
+                "title": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+                "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
+                "severity": "high",
+                "cwe": [
+                  "CWE-94",
+                  "CWE-95",
+                  "CWE-1336"
+                ],
+                "cvss": {
+                  "score": 8.1,
+                  "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                },
+                "range": ">=1.26.0 <1.53.1"
+              }
+            ],
+            "effects": [],
+            "range": ">=1.26.0 <1.53.1",
+            "nodes": [
+              "node_modules/es-toolkit"
+            ],
+            "fixAvailable": true
+          },
+          "semver": {
+            "name": "semver",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1253088,
+                "name": "semver",
+                "dependency": "semver",
+                "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+                "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+                "severity": "moderate",
+                "cwe": [
+                  "CWE-400",
+                  "CWE-770"
+                ],
+                "cvss": {
+                  "score": 6.2,
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+                },
+                "range": ">=7.0.0 <7.8.6"
+              }
+            ],
+            "effects": [],
+            "range": "7.0.0 - 7.8.5",
+            "nodes": [
+              "node_modules/semver"
+            ],
+            "fixAvailable": true
+          }
+        },
+        "metadata": {
+          "vulnerabilities": {
+            "info": 0,
+            "low": 0,
+            "moderate": 1,
+            "high": 1,
+            "critical": 0,
+            "total": 2
+          },
+          "dependencies": {
+            "prod": 65,
+            "dev": 514,
+            "optional": 114,
+            "peer": 42,
+            "peerOptional": 0,
+            "total": 616
+          }
+        }
+      }
+    },
+    {
+      "stage": "initial-audit-full",
+      "command": "npm audit --json",
+      "exit_status": 1,
+      "location": "original frontend before changes",
+      "captured_at_utc": "2026-12-25T14:50:22.941852+00:00",
+      "stdout_sha256": "0380dbf81fffb1a0570cb6161b0f0b15cfd40bb531c016d2d6bfbcfb58e6295b",
+      "response": {
+        "auditReportVersion": 2,
+        "vulnerabilities": {
+          "@typescript-eslint/eslint-plugin": {
+            "name": "@typescript-eslint/eslint-plugin",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              "@typescript-eslint/type-utils",
+              "@typescript-eslint/utils"
+            ],
+            "effects": [
+              "typescript-eslint"
+            ],
+            "range": "6.16.0 - 8.72.2",
+            "nodes": [
+              "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/eslint-plugin"
+            ],
+            "fixAvailable": true
+          },
+          "@typescript-eslint/parser": {
+            "name": "@typescript-eslint/parser",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              "@typescript-eslint/typescript-estree"
+            ],
+            "effects": [
+              "typescript-eslint"
+            ],
+            "range": "6.16.0 - 8.72.2",
+            "nodes": [
+              "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/parser"
+            ],
+            "fixAvailable": true
+          },
+          "@typescript-eslint/type-utils": {
+            "name": "@typescript-eslint/type-utils",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              "@typescript-eslint/typescript-estree",
+              "@typescript-eslint/utils"
+            ],
+            "effects": [
+              "@typescript-eslint/eslint-plugin"
+            ],
+            "range": "6.16.0 - 8.72.2",
+            "nodes": [
+              "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/eslint-plugin/node_modules/@typescript-eslint/type-utils"
+            ],
+            "fixAvailable": true
+          },
+          "@typescript-eslint/typescript-estree": {
+            "name": "@typescript-eslint/typescript-estree",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              "minimatch"
+            ],
+            "effects": [
+              "@typescript-eslint/parser",
+              "@typescript-eslint/type-utils",
+              "@typescript-eslint/utils",
+              "typescript-eslint"
+            ],
+            "range": "6.16.0 - 8.72.2",
+            "nodes": [
+              "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/typescript-estree"
+            ],
+            "fixAvailable": true
+          },
+          "@typescript-eslint/utils": {
+            "name": "@typescript-eslint/utils",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              "@typescript-eslint/typescript-estree"
+            ],
+            "effects": [
+              "@typescript-eslint/eslint-plugin",
+              "@typescript-eslint/type-utils",
+              "typescript-eslint"
+            ],
+            "range": "6.16.0 - 8.72.2",
+            "nodes": [
+              "node_modules/eslint-config-next/node_modules/typescript-eslint/node_modules/@typescript-eslint/utils"
+            ],
+            "fixAvailable": true
+          },
+          "cross-spawn": {
+            "name": "cross-spawn",
+            "severity": "critical",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1250823,
+                "name": "cross-spawn",
+                "dependency": "cross-spawn",
+                "title": "cross-spawn: Command injection on Windows when spawning batch files",
+                "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+                "severity": "critical",
+                "cwe": [
+                  "CWE-78"
+                ],
+                "cvss": {
+                  "score": 0,
+                  "vectorString": null
+                },
+                "range": ">=7.0.0 <7.1.0"
+              },
+              {
+                "source": 1251546,
+                "name": "cross-spawn",
+                "dependency": "cross-spawn",
+                "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+                "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+                "severity": "high",
+                "cwe": [
+                  "CWE-88"
+                ],
+                "cvss": {
+                  "score": 0,
+                  "vectorString": null
+                },
+                "range": ">=7.0.4 <7.1.0"
+              },
+              {
+                "source": 1251581,
+                "name": "cross-spawn",
+                "dependency": "cross-spawn",
+                "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+                "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+                "severity": "high",
+                "cwe": [
+                  "CWE-78"
+                ],
+                "cvss": {
+                  "score": 8.1,
+                  "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                },
+                "range": ">=7.0.0 <7.1.1"
+              }
+            ],
+            "effects": [],
+            "range": "7.0.0 - 7.1.0",
+            "nodes": [
+              "node_modules/cross-spawn"
+            ],
+            "fixAvailable": true
+          },
+          "es-toolkit": {
+            "name": "es-toolkit",
+            "severity": "high",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1254465,
+                "name": "es-toolkit",
+                "dependency": "es-toolkit",
+                "title": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+                "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
+                "severity": "high",
+                "cwe": [
+                  "CWE-94",
+                  "CWE-95",
+                  "CWE-1336"
+                ],
+                "cvss": {
+                  "score": 8.1,
+                  "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+                },
+                "range": ">=1.26.0 <1.53.1"
+              }
+            ],
+            "effects": [],
+            "range": ">=1.26.0 <1.53.1",
+            "nodes": [
+              "node_modules/es-toolkit"
+            ],
+            "fixAvailable": true
+          },
+          "minimatch": {
+            "name": "minimatch",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1244623,
+                "name": "minimatch",
+                "dependency": "minimatch",
+                "title": "minimatch has potential denial of service via globparts amplification",
+                "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+                "severity": "moderate",
+                "cwe": [
+                  "CWE-405"
+                ],
+                "cvss": {
+                  "score": 0,
+                  "vectorString": null
+                },
+                "range": ">=7.0.0 <11.0.1"
+              },
+              {
+                "source": 1251034,
+                "name": "minimatch",
+                "dependency": "minimatch",
+                "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+                "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+                "severity": "moderate",
+                "cwe": [
+                  "CWE-116"
+                ],
+                "cvss": {
+                  "score": 5.4,
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+                },
+                "range": ">=7.4.0 <=11.0.7"
+              }
+            ],
+            "effects": [
+              "@typescript-eslint/typescript-estree"
+            ],
+            "range": "7.0.0 - 11.0.7",
+            "nodes": [
+              "node_modules/eslint-config-next/node_modules/minimatch"
+            ],
+            "fixAvailable": true
+          },
+          "parse5": {
+            "name": "parse5",
+            "severity": "high",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1253787,
+                "name": "parse5",
+                "dependency": "parse5",
+                "title": "parse5: denial of service through incorrect low-surrogate pairing",
+                "url": "https://github.com/advisories/GHSA-wp8c-jm64-5g84",
+                "severity": "high",
+                "cwe": [
+                  "CWE-248"
+                ],
+                "cvss": {
+                  "score": 7.5,
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+                },
+                "range": ">=7.0.0 <8.1.1"
+              }
+            ],
+            "effects": [],
+            "range": "7.0.0 - 8.1.0",
+            "nodes": [
+              "node_modules/parse5"
+            ],
+            "fixAvailable": true
+          },
+          "semver": {
+            "name": "semver",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1253088,
+                "name": "semver",
+                "dependency": "semver",
+                "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+                "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+                "severity": "moderate",
+                "cwe": [
+                  "CWE-400",
+                  "CWE-770"
+                ],
+                "cvss": {
+                  "score": 6.2,
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+                },
+                "range": ">=7.0.0 <7.8.6"
+              },
+              {
+                "source": 1253089,
+                "name": "semver",
+                "dependency": "semver",
+                "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+                "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+                "severity": "moderate",
+                "cwe": [
+                  "CWE-400",
+                  "CWE-770"
+                ],
+                "cvss": {
+                  "score": 6.2,
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+                },
+                "range": ">=6.0.0 <6.3.2"
+              }
+            ],
+            "effects": [],
+            "range": "6.0.0 - 6.3.1 || 7.0.0 - 7.8.5",
+            "nodes": [
+              "node_modules/@babel/core/node_modules/semver",
+              "node_modules/@babel/helper-compilation-targets/node_modules/semver",
+              "node_modules/eslint-plugin-import/node_modules/semver",
+              "node_modules/eslint-plugin-react/node_modules/semver",
+              "node_modules/node-exports-info/node_modules/semver",
+              "node_modules/semver"
+            ],
+            "fixAvailable": true
+          },
+          "typescript-eslint": {
+            "name": "typescript-eslint",
+            "severity": "moderate",
+            "isDirect": false,
+            "via": [
+              "@typescript-eslint/eslint-plugin",
+              "@typescript-eslint/parser",
+              "@typescript-eslint/typescript-estree",
+              "@typescript-eslint/utils"
+            ],
+            "effects": [],
+            "range": "<=8.72.2",
+            "nodes": [
+              "node_modules/eslint-config-next/node_modules/typescript-eslint"
+            ],
+            "fixAvailable": true
+          },
+          "vite": {
+            "name": "vite",
+            "severity": "critical",
+            "isDirect": false,
+            "via": [
+              {
+                "source": 1253290,
+                "name": "vite",
+                "dependency": "vite",
+                "title": "Vite: Network-exposed development server permits remote code execution",
+                "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+                "severity": "critical",
+                "cwe": [
+                  "CWE-116"
+                ],
+                "cvss": {
+                  "score": 0,
+                  "vectorString": null
+                },
+                "range": ">=8.3.0 <8.3.7"
+              }
+            ],
+            "effects": [],
+            "range": "8.3.0 - 8.3.6",
+            "nodes": [
+              "node_modules/vite"
+            ],
+            "fixAvailable": true
+          }
+        },
+        "metadata": {
+          "vulnerabilities": {
+            "info": 0,
+            "low": 0,
+            "moderate": 8,
+            "high": 2,
+            "critical": 2,
+            "total": 12
+          },
+          "dependencies": {
+            "prod": 65,
+            "dev": 514,
+            "optional": 114,
+            "peer": 42,
+            "peerOptional": 0,
+            "total": 616
+          }
+        }
+      }
+    },
+    {
+      "stage": "final-audit-production",
+      "command": "npm audit --omit=dev --json",
+      "exit_status": 0,
+      "location": "isolated reviewed copy after clean npm ci",
+      "captured_at_utc": "2026-12-25T15:04:27.298571+00:00",
+      "stdout_sha256": "0a87123ebae1f204eabc5a1e75aead967eb7d2b0363f0697839274c628619e2f",
+      "response": {
+        "auditReportVersion": 2,
+        "vulnerabilities": {},
+        "metadata": {
+          "vulnerabilities": {
+            "info": 0,
+            "low": 0,
+            "moderate": 0,
+            "high": 0,
+            "critical": 0,
+            "total": 0
+          },
+          "dependencies": {
+            "prod": 65,
+            "dev": 515,
+            "optional": 114,
+            "peer": 42,
+            "peerOptional": 0,
+            "total": 617
+          }
+        }
+      }
+    },
+    {
+      "stage": "final-audit-full",
+      "command": "npm audit --json",
+      "exit_status": 0,
+      "location": "isolated reviewed copy after clean npm ci",
+      "captured_at_utc": "2026-12-25T15:04:30.207099+00:00",
+      "stdout_sha256": "0a87123ebae1f204eabc5a1e75aead967eb7d2b0363f0697839274c628619e2f",
+      "response": {
+        "auditReportVersion": 2,
+        "vulnerabilities": {},
+        "metadata": {
+          "vulnerabilities": {
+            "info": 0,
+            "low": 0,
+            "moderate": 0,
+            "high": 0,
+            "critical": 0,
+            "total": 0
+          },
+          "dependencies": {
+            "prod": 65,
+            "dev": 515,
+            "optional": 114,
+            "peer": 42,
+            "peerOptional": 0,
+            "total": 617
+          }
+        }
+      }
+    },
+    {
+      "stage": "workspace-audit-production",
+      "command": "npm audit --omit=dev --json",
+      "exit_status": 0,
+      "location": "original frontend after applying reviewed lock and clean npm ci",
+      "captured_at_utc": "2026-12-25T15:10:05.913725+00:00",
+      "stdout_sha256": "0a87123ebae1f204eabc5a1e75aead967eb7d2b0363f0697839274c628619e2f",
+      "response": {
+        "auditReportVersion": 2,
+        "vulnerabilities": {},
+        "metadata": {
+          "vulnerabilities": {
+            "info": 0,
+            "low": 0,
+            "moderate": 0,
+            "high": 0,
+            "critical": 0,
+            "total": 0
+          },
+          "dependencies": {
+            "prod": 65,
+            "dev": 515,
+            "optional": 114,
+            "peer": 42,
+            "peerOptional": 0,
+            "total": 617
+          }
+        }
+      }
+    },
+    {
+      "stage": "workspace-audit-full",
+      "command": "npm audit --json",
+      "exit_status": 0,
+      "location": "original frontend after applying reviewed lock and clean npm ci",
+      "captured_at_utc": "2026-12-25T15:10:07.708977+00:00",
+      "stdout_sha256": "0a87123ebae1f204eabc5a1e75aead967eb7d2b0363f0697839274c628619e2f",
+      "response": {
+        "auditReportVersion": 2,
+        "vulnerabilities": {},
+        "metadata": {
+          "vulnerabilities": {
+            "info": 0,
+            "low": 0,
+            "moderate": 0,
+            "high": 0,
+            "critical": 0,
+            "total": 0
+          },
+          "dependencies": {
+            "prod": 65,
+            "dev": 515,
+            "optional": 114,
+            "peer": 42,
+            "peerOptional": 0,
+            "total": 617
+          }
+        }
+      }
+    }
+  ],
+  "local_evidence_directory": "/private/tmp/humantria-security93b1-1xi1a9ut",
+  "passed_checks_log_sha256": {
+    "clean-npm-ci.log": "d134ce46082c3c2ad7eee6a47527cc9397fc5414c941e1fbff4c56c25cf2f66e",
+    "workspace-npm-ci.log": "9b3cdf27a3a8b958fc33894badbe113dccbd99561bd24417ce7e7743d4982517",
+    "frontend-lint.log": "35664d54d1cc2000ae36698e22cd00aa2fcb42d7257c1b1f377a0348ec2ac7ab",
+    "frontend-typecheck.log": "a8d345895c5f7e24d39ba8bf162b4a807aceed20b374ed87e66ed364283acec8",
+    "frontend-test.log": "df66a11945517218a9bc4f7864bf26382ce4ed601d9bd5a57d8104c87bbb05d1",
+    "build-standard.log": "79e8f25c2f26c8842d309bbfcd44e68d48f7af443db3e05008d07d502a46576f",
+    "build-image.log": "f1641f227f0e7001bb561d6f5b930401e55ecc2358e6a077f27319a3f409b5a2",
+    "backend-ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "backend-mypy.log": "48f1ab828deeaeb4ed5982160783dfab96668aba5c46a5a094b6745cbc02a8f2",
+    "backend-pytest.log": "ac1f7de0bb2469191557e6fb36b54b38f1eb0a748d7d0a69821c35652a7e81fe",
+    "backend-migration.log": "b7c664fc75f7db9391bbe2f71d4916ea4795266ad9129cea65d1d7d1f10e332e",
+    "browser-preflight.log": "d6db28d3212c06f24b2dfede582d743b444c05f1d865211edb30405018eafa81",
+    "playwright-auth.log": "d3ac3076320db9985a6914649638d8bb2b23a2fbc5e95ecf7ad1a3ca8fb1263e",
+    "playwright-demo.log": "5ba6f2bcdecf1df0f591fe55b42428872bad64e4af799e1dac57f731832b44be",
+    "treatment-smoke.mjs.log": "05d6716d402949f38800137918514b8a1785fb4d4a1f047a4c9de1d44ac7efa4",
+    "donut-smoke.mjs.log": "a09078d6e662f76b8e10d7bf7819fae9588b5362760b3cb09b414350e7913c2d",
+    "closure-migration.log": "6d2a95c03881cebf30718882c0624c990ff800cefda217c40021ebb9374b2edf",
+    "cleanup.log": "3dc8a41541a49eaf1efcbc131195495f1736880908247fd34cda8a0fcc40c86e"
+  },
+  "tree_checks": {
+    "initial_npm_ls_all_exit": 0,
+    "initial_npm_ls_all_json_exit": 0,
+    "isolated_clean_install_npm_ls_all_json_exit": 0,
+    "original_workspace_npm_ls_all_json_exit": 0
+  },
+  "lifecycle_policy": "Unchanged npm12 default: original fsevents2.3.3 and unrs-resolver1.12.2 hooks blocked; no new hook and no blanket approval."
+}

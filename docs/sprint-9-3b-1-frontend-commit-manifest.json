@@ -1,0 +1,40 @@
+{
+  "sprint": "9.3B.1",
+  "status": "PROPOSED_ONLY_PASS_WITH_CONDITIONS_AWAITING_OWNER_REVIEW",
+  "repository": "health-monitor-platform-frontend",
+  "branch": "main",
+  "expected_head": "0d8a13d3049562c1ed6332337945efb408ca3bed",
+  "proposed_message": "fix: remediate vulnerable frontend dependencies",
+  "file_count": 6,
+  "reviewed_files": [
+    "package-lock.json",
+    "docs/sprint-9-3b-1-security-remediation.md",
+    "docs/sprint-9-3b-1-dependency-changes.json",
+    "docs/sprint-9-3b-1-audit-evidence.json",
+    "docs/sprint-9-3b-1-backend-commit-manifest.json",
+    "docs/sprint-9-3b-1-frontend-commit-manifest.json"
+  ],
+  "security_implementation_files": [
+    "package-lock.json"
+  ],
+  "documentation_files": [
+    "docs/sprint-9-3b-1-security-remediation.md",
+    "docs/sprint-9-3b-1-dependency-changes.json",
+    "docs/sprint-9-3b-1-audit-evidence.json",
+    "docs/sprint-9-3b-1-backend-commit-manifest.json",
+    "docs/sprint-9-3b-1-frontend-commit-manifest.json"
+  ],
+  "sha256_excludes_manifest_itself": true,
+  "sha256": {
+    "package-lock.json": "5886bc4041925f5a301144577589b50d0aff12a8ab19fc28226add55312a23d2",
+    "docs/sprint-9-3b-1-security-remediation.md": "f19ee4a3725eec51945dd47607fe59eb772ca4eade04ac985f81d5156f93e888",
+    "docs/sprint-9-3b-1-dependency-changes.json": "de36fa04241c52e0150726ddc44d863e66cd01cf99619df765e8f969ab99942f",
+    "docs/sprint-9-3b-1-audit-evidence.json": "febe0a84c6107fd4309cc1b1c86079ccef94de1d88f891f3ef67d6417c6a05c3",
+    "docs/sprint-9-3b-1-backend-commit-manifest.json": "7508f31ec91a58db35fbd9fa782c9592fe32aaf2ef1a0b385b637b47861f539c"
+  },
+  "package_json_unchanged_sha256": "e60258fa602fbcb7cd91f860ce8816688a1d1348ce56735ec1e0d6aeb1a266eb",
+  "staging_performed": false,
+  "commit_performed": false,
+  "push_authorized": false,
+  "approval_gate": "Explicit separate owner approval required before staging/committing frontend 9.3B.1 or backend 9.3B; no push or Sprint 9.2B work authorized."
+}
