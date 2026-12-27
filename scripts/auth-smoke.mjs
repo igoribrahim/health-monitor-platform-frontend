@@ -32,7 +32,21 @@ try {
     process.env.SYNTHETIC_SMOKE_API_ORIGIN=`http://127.0.0.1:${apiPort}`;
     const origin = `https://${frontendImage ? "portal.synthetic.test" : "127.0.0.1"}:${tlsPort}`;
     execFileSync("openssl", ["req", "-x509", "-newkey", "rsa:2048", "-nodes", "-days", "1", "-subj", "/CN=localhost", "-addext", "subjectAltName=IP:127.0.0.1,DNS:localhost,DNS:portal.synthetic.test,DNS:host.docker.internal", "-keyout", join(temporary, "key.pem"), "-out", join(temporary, "cert.pem")], { stdio: "ignore" });
-    start(python, ["-m", "uvicorn", "tests.auth_smoke_app:app", "--host", "127.0.0.1", "--port", String(apiPort), "--no-access-log", "--log-level", "error"], { cwd: backend, env: { ...process.env, SYNTHETIC_AUTH_DATABASE_URL: database, SYNTHETIC_WEB_ORIGIN: origin } });
+    assert(process.env.SYNTHETIC_SEED_DATABASE_URL, "Separate synthetic provisioning connection required");
+    execFileSync(python, ["-m", "tests.auth_smoke_seed"], { cwd: backend, env: process.env, stdio: "pipe" });
+    const apiEnvironment = { ...process.env, SYNTHETIC_AUTH_DATABASE_URL: database, SYNTHETIC_WEB_ORIGIN: origin };
+    delete apiEnvironment.SYNTHETIC_SEED_DATABASE_URL;
+    delete apiEnvironment.BACKFILL_TEST_CONFIG;
+    delete apiEnvironment.RLS_TEST_CONFIG;
+    delete apiEnvironment.TEST_DATABASE_URL;
+    delete apiEnvironment.DATABASE_URL;
+    delete apiEnvironment.TENANCY_MIGRATION_DATABASE_URL;
+    delete apiEnvironment.OWNERSHIP_MIGRATION_DATABASE_URL;
+    delete apiEnvironment.SYNTHETIC_MIGRATION_DATABASE_URL;
+    delete apiEnvironment.SYNTHETIC_WORKER_DATABASE_URL;
+    const frontendEnvironment = { ...apiEnvironment };
+    delete frontendEnvironment.SYNTHETIC_AUTH_DATABASE_URL;
+    start(python, ["-m", "uvicorn", "tests.auth_smoke_app:app", "--host", "127.0.0.1", "--port", String(apiPort), "--no-access-log", "--log-level", "error"], { cwd: backend, env: apiEnvironment });
     await ready(`http://127.0.0.1:${apiPort}/health`);
     if (process.env.SYNTHETIC_TREATMENT === "1") {
         execFileSync(python,["-m","tests.treatment_seed"],{cwd:backend,env:process.env,stdio:"pipe"});
@@ -49,7 +63,7 @@ try {
             "--env",`HEALTH_WEB_ORIGIN=${origin}`,"--env",`HEALTH_API_BASE_URL=https://host.docker.internal:${apiTlsPort}`,
             "--env","NODE_EXTRA_CA_CERTS=/tmp/synthetic-ca.pem",frontendImage]);
     } else {
-    start(process.execPath, ["scripts/start.mjs"], { env: { ...process.env, APP_ENV: "local", PORT: String(nextPort), PORTAL_MODE: "api", HEALTH_API_BASE_URL: `http://127.0.0.1:${apiPort}`, HEALTH_WEB_ORIGIN: origin, NEXT_TELEMETRY_DISABLED: "1" } });
+    start(process.execPath, ["scripts/start.mjs"], { env: { ...frontendEnvironment, APP_ENV: "local", PORT: String(nextPort), PORTAL_MODE: "api", HEALTH_API_BASE_URL: `http://127.0.0.1:${apiPort}`, HEALTH_WEB_ORIGIN: origin, NEXT_TELEMETRY_DISABLED: "1" } });
     }
     await ready(`http://127.0.0.1:${nextPort}/login`);
     proxy = httpsServer({ key: await readFile(join(temporary, "key.pem")), cert: await readFile(join(temporary, "cert.pem")) }, (incoming, outgoing) => {

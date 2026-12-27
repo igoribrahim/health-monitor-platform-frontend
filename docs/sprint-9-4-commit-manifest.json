@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "sprint": "9.4",
+  "repository": "health-monitor-platform-frontend",
+  "parent_commit": "1c21f83257beec102f96f5e66c36eb097af8b747",
+  "proposed_message": "test: isolate browser fixture credentials",
+  "approval": "Explicit owner approval required; all changes remain unstaged and uncommitted.",
+  "self_excluded": "docs/sprint-9-4-commit-manifest.json",
+  "file_count": 1,
+  "files": [
+    {
+      "path": "scripts/auth-smoke.mjs",
+      "sha256": "73b2dc84517a7c87440e33c435ce7bbd5cda8f60e6febcb55f1165ed695ec524"
+    }
+  ]
+}
