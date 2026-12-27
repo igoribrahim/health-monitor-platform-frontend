@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { headers } from "next/headers";
 import { requireSession } from "@/lib/current-session";
 import type { Metadata } from "next";
@@ -51,7 +52,7 @@ export default async function RootLayout({
                 <strong>Acompanhamento</strong>
               </div>
               <div className="topbar-right">
-                {identity && <><a href="/acesso">Acesso e compartilhamento</a><form method="post" action="/auth/logout"><input type="hidden" name="csrf" value={identity.csrf_token}/><button type="submit">Sair</button></form></>}
+                {identity && <><Link href="/clinicas" prefetch={false}>Clínicas e pacientes</Link><a href="/acesso">Acesso e compartilhamento</a><form method="post" action="/auth/logout"><input type="hidden" name="csrf" value={identity.csrf_token}/><button type="submit">Sair</button></form></>}
                 <span>
                   <span className="live-dot" />{" "}
                   {demo ? "Dados sintéticos" : "Integração de desenvolvimento"}

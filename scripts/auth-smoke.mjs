@@ -1,5 +1,6 @@
 // Test-only synthetic OIDC/browser harness. No test identity endpoint exists in app/.
 import assert from "node:assert/strict";
+import {scopedClinicalSmoke} from "./scoped-clinical-smoke.mjs";
 import { spawn, execFileSync } from "node:child_process";
 import { mkdtemp, rm, readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -28,6 +29,7 @@ async function ready(url) { for (let i = 0; i < 150; i++) {
 } throw new Error("Synthetic server unavailable"); }
 try {
     const apiPort = await port(), nextPort = await port(), tlsPort = await port();
+    process.env.SYNTHETIC_SMOKE_API_ORIGIN=`http://127.0.0.1:${apiPort}`;
     const origin = `https://${frontendImage ? "portal.synthetic.test" : "127.0.0.1"}:${tlsPort}`;
     execFileSync("openssl", ["req", "-x509", "-newkey", "rsa:2048", "-nodes", "-days", "1", "-subj", "/CN=localhost", "-addext", "subjectAltName=IP:127.0.0.1,DNS:localhost,DNS:portal.synthetic.test,DNS:host.docker.internal", "-keyout", join(temporary, "key.pem"), "-out", join(temporary, "cert.pem")], { stdio: "ignore" });
     start(python, ["-m", "uvicorn", "tests.auth_smoke_app:app", "--host", "127.0.0.1", "--port", String(apiPort), "--no-access-log", "--log-level", "error"], { cwd: backend, env: { ...process.env, SYNTHETIC_AUTH_DATABASE_URL: database, SYNTHETIC_WEB_ORIGIN: origin } });
@@ -199,6 +201,7 @@ try {
     await patient.page.getByRole("button", { name: "Revogar acesso" }).click();
     await doctor.page.goto(origin + "/peso");
     await doctor.page.getByText("Acesso não autorizado. Verifique a configuração da integração no servidor.", { exact: true }).waitFor();
+    await scopedClinicalSmoke({origin,patient,doctor,browser,python,backend});
     const cookies = await patient.context.cookies();
     const session = cookies.find(c => c.name === "__Host-healthsync-session");
     assert(session?.httpOnly && session.secure && session.sameSite === "Lax");

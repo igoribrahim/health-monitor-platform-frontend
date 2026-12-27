@@ -13,6 +13,15 @@ export function proxy(request:NextRequest) {
   }
   // Routing context only; authentication and clinical authorization stay server-side.
   headers.set("x-healthsync-path",request.nextUrl.pathname);
-  return NextResponse.next({request:{headers}});
+  const protectedClinical=request.nextUrl.pathname.startsWith("/clinicas")||request.nextUrl.pathname.startsWith("/clinical/");
+  if(protectedClinical&&(["x-tenant-id","x-humantria-tenant","x-humantria-tenant-id","x-clinic-id","x-membership-id","x-humantria-membership-id","x-clinic-roles","x-humantria-roles","x-healthsync-patient"].some(h=>request.headers.has(h))||["tenant_id","clinic_id","membership_id","roles"].some(k=>request.nextUrl.searchParams.has(k)))){
+    return new NextResponse(null,{status:400,headers:{"Cache-Control":"private, no-store",Vary:"Cookie, Authorization"}});
+  }
+  const response=NextResponse.next({request:{headers}});
+  if(request.nextUrl.pathname.startsWith("/clinicas")||request.nextUrl.pathname.startsWith("/clinical/")){
+    response.headers.set("Cache-Control","private, no-store");
+    response.headers.set("Vary","Cookie, Authorization");
+  }
+  return response;
 }
 export const config={matcher:["/((?!_next/static|_next/image|icon.svg).*)"]};

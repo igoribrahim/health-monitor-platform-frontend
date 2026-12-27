@@ -1,0 +1,11 @@
+# Sprint 9.2B frontend clinical integration
+
+Use /clinicas to discover current active clinic memberships. Selection is an explicit clinic UUID in /clinicas/{tenantId}; authorized patients link to /clinicas/{tenantId}/pacientes/{patientId}. No default clinic, active-clinic cookie or browser storage is used. The old selected-patient cookie remains solely legacy behavior and is not forwarded as scoped authority.
+
+clinical-server.ts validates UUIDs and typed responses, forwards only the existing opaque session to fixed backend URLs, uses no-store and timeout/cancellation signals and discards cancelled results. Authorization failures are generic; no upstream private body or provider token is returned. ClinicalNavigation hides old content while navigation is pending and each new context remounts by clinic/patient key. There is no shared mutable patient/clinic request state.
+
+The scoped patient page reuses the treatment chart/provenance/period contract and provides existing medication/phase create operations plus scoped PUT edits. Fixed /clinical/tenants/{tenantId}/patients/{patientId}/{operation} BFF actions validate fields, reject alternate body/header/query selectors, verify Origin, forward CSRF and opaque session only and redirect to that exact context. They never set clinic/patient authorization cookies. Grant/revoke BFF actions are supported without introducing complete role-specific management UX. Visible forms confer no permission: the backend checks the exact operation each time.
+
+Root dynamic rendering, API fetch no-store and protected proxy/BFF headers prevent shared protected caching. New tests cover discovery, context URLs, header/cookie/token boundaries, malformed and cancelled requests, denial, immediate old-content removal and late old-context children. The existing HTTPS synthetic OIDC harness now always invokes scoped-clinical-smoke.mjs for two-clinic self/grant/owned-write/revocation/cache coverage. The treatment demo and donut harnesses remain intact. No white-label branding or new dependency is introduced.
+
+See the backend ADR0009, operation inventory, final validation report and proposed manifests. Multi-clinic clinical production use and Sprint9.4 remain unapproved.
